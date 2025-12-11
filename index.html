@@ -1,0 +1,507 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="#">Karolis Kuklis</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#education">Education</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#experience">Experience</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#hobbies">Hobbies</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contact">Contact Me</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="vh-100 d-flex align-items-center justify-content-center bg-dark text-white" id="hero">
+        <div class="text-center">
+            <img src="images/PFP.jpg" class="rounded-circle mb-4" width="150" alt="Profile Picture">
+             <h1>Karolis Kuklis</h1>
+             <h3>Cloud Computing Student</h3>
+        </div>
+    </section>
+
+    <!-- About Me Section -->
+    <section id="about" class="py-5 fade-in">
+        <div class="container">
+            <div class="row align-items-center">
+
+                <div class="col-md-4 text-center">
+                    <img src="images/PFP.jpg" class="img-fluid rounded-circle mb-3" width="200" alt="Profile">
+                </div>
+
+                <div class="col-md-8">
+                    <h2>About Me</h2>
+                    <p>
+                        Hi, my name is Karolis, I am a 21 year old Cloud Computing student at TUD with an interest in learning and furthering my knowledge in the broad subject of computing, specifically cloud computing and its associated fields of study such as networking, 
+                        operating systems, virtual machines and the technologies used to run and manage cloud-based environments.
+                    </p>
+                    <P>
+                        I personally most enjoy working on projects where I have a hand in the entire development process from designing and planning all the way to the implementation and completion of my or my teams solution. 
+                        Building projects from start to finish has also helped me develop a stronger understanding of how systems connect and interact furthering my knowledge in many cloud computing aspects.
+                    </P>
+                    <p>
+                        My goal is to continue learning and improving via future roles that I decide to take on, and to keep gaining more hands-on experience in the field.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+<!-- Education Section -->
+    <section id="education" class="py-5 bg-light fade-in">
+        <div class="container">
+            <h2 class="mb-4">Education</h2>
+
+            <div class="row">
+
+                <!-- Left: Degree Info -->
+                <div class="col-md-6">
+                    <h4>Course - Cloud Computing</h4>
+                    <p><strong>Institution:</strong> TUD Tallaght Campus </p>
+                    <p><strong>Years:</strong> 2022 - Present</p>
+                    <p><strong>GPA:</strong> 2.7</p>
+                    <p>
+                        Over the course of my 4 year course I've gained insight into many major subjects pertaining to Cloud computing and computing in general, this includes areas such as networking, operating systems, databases, scripting, web development, 
+                        and the fundamentals of cloud and distributed systems. The course has given me experience with tools and platforms such as Linux, virtual machines and various development environments that are commonly used in the industry. 
+                        It has helped me develop skills like troubleshooting, team work and project planning.
+                    </p>
+                    <p>
+                        Throughout labs and projects with many different systems in practical, hands-on environments I've gained a better understanding on how the concepts we learn in class apply in real situations and how different systems interact with each other. 
+                        Overall, the programme has helped me build a strong foundation in computing as a whole, and I plan to continue improving as I progress through my final year and into the workforce.
+                    </p>
+                </div>
+
+                <!-- Right: Grade Drop Down -->
+                <div class="col-md-6">
+                    <h4>Modules & Grades</h4>
+
+                    <div class="accordion" id="modulesAccordion">
+
+                        <!-- Year 1 -->
+                        <div class="accordion-item">
+                            <h2 class="accordion-header" id="year1-header">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#year1">
+                                    Year 1
+                                </button>
+                            </h2>
+                            <div id="year1" class="accordion-collapse collapse" data-bs-parent="#modulesAccordion">
+                                <div class="accordion-body">
+                                    <ul class="list-group">
+                                        <li class="list-group-item d-flex justify-content-between">
+                                            <p>Business & Information Sys</p>
+                                            <p>B</p>
+                                        </li>
+                                        <li class="list-group-item d-flex justify-content-between">
+                                            <p>Computer Architecture</p>
+                                            <p>B-</p>
+                                        </li>
+                                        <li class="list-group-item d-flex justify-content-between">
+                                            <p>Critical Skills Development</p>
+                                            <p>B</span>
+                                        </li>
+                                        <li class="list-group-item d-flex justify-content-between">
+                                            <p>Database Fundamentals</p>
+                                            <p>B-</p>
+                                        </li>
+                                        <li class="list-group-item d-flex justify-content-between">
+                                            <p>Discrete Mathematics 1</p>
+                                            <p>B-</p>
+                                        </li>
+                                        <li class="list-group-item d-flex justify-content-between">
+                                            <p>Object Oriented Systems Analysis</p>
+                                            <p>C</p>
+                                        </li>
+                                        <li class="list-group-item d-flex justify-content-between">
+                                            <p>Operating Systems Fundamentals</p>
+                                            <p>C+</p>
+                                        </li>
+                                        <li class="list-group-item d-flex justify-content-between">
+                                            <p>Social Media Communications</p>
+                                            <p>B</p>
+                                        </li>
+                                        <li class="list-group-item d-flex justify-content-between">
+                                            <p>Software Development 1</p>
+                                            <p>B-</p>
+                                        </li>
+                                        <li class="list-group-item d-flex justify-content-between">
+                                            <p>Software Development 2</p>
+                                            <p>C</p>
+                                        </li>
+                                        <li class="list-group-item d-flex justify-content-between">
+                                            <p>Statistics</p>
+                                            <p>B+</p>
+                                        </li>
+                                        <li class="list-group-item d-flex justify-content-between">
+                                            <p>Visual Design & User Experience</p>
+                                            <p>B-</p>
+                                        </li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Year 2 -->
+                        <div class="accordion-item">
+                            <h2 class="accordion-header" id="year2-header">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#year2">
+                                    Year 2
+                                </button>
+                            </h2>
+                            <div id="year2" class="accordion-collapse collapse" data-bs-parent="#modulesAccordion">
+                                <div class="accordion-body">
+                                    <ul class="list-group">
+                                        <li class="list-group-item d-flex justify-content-between">
+                                            <p>Advanced Database Technologies</p>
+                                            <p>B</p>
+                                        </li>
+                                        <li class="list-group-item d-flex justify-content-between">
+                                            <p>Client-side Web Development</p>
+                                            <p>C</p>
+                                        </li>
+                                        <li class="list-group-item d-flex justify-content-between">
+                                            <p>Database Admin & Analysis</p>
+                                            <p>C+</p>
+                                        </li>
+                                        <li class="list-group-item d-flex justify-content-between">
+                                            <p>Discrete Mathematics 2</p>
+                                            <p>A</p>
+                                        </li>
+                                        <li class="list-group-item d-flex justify-content-between">
+                                            <p>IT Scripting & Automation</p>
+                                            <p>C+</p>
+                                        </li>
+                                        <li class="list-group-item d-flex justify-content-between">
+                                            <p>IT Service Management</p>
+                                            <p>C</p>
+                                        </li>
+                                        <li class="list-group-item d-flex justify-content-between">
+                                            <p>Information Security</p>
+                                            <p>C+</p>
+                                        </li>
+                                        <li class="list-group-item d-flex justify-content-between">
+                                            <p>Management Science</p>
+                                            <p>B+</p>
+                                        </li>
+                                        <li class="list-group-item d-flex justify-content-between">
+                                            <p>Network Fundamentals</p>
+                                            <p>B</p>
+                                        </li>
+                                        <li class="list-group-item d-flex justify-content-between">
+                                            <p>Project</p>
+                                            <p>B</p>
+                                        </li>
+                                        <li class="list-group-item d-flex justify-content-between">
+                                            <p>Routing & Switching Essentials</p>
+                                            <p>B-</p>
+                                        </li>
+                                        <li class="list-group-item d-flex justify-content-between">
+                                            <p>Software Quality Assurance and Testing</p>
+                                            <p>D</p>
+                                        </li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Year 3 -->
+                        <div class="accordion-item">
+                            <h2 class="accordion-header" id="year3-header">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#year3">
+                                    Year 3
+                                </button>
+                            </h2>
+                            <div id="year3" class="accordion-collapse collapse" data-bs-parent="#modulesAccordion">
+                                <div class="accordion-body">
+                                    <ul class="list-group">
+                                        <li class="list-group-item d-flex justify-content-between">
+                                            <p>Advanced Routing & Switching</p>
+                                            <p>C</p>
+                                        </li>
+                                        <li class="list-group-item d-flex justify-content-between">
+                                            <p>Big Data Technologies</p>
+                                            <p>B-</p>
+                                        </li>
+                                        <li class="list-group-item d-flex justify-content-between">
+                                            <p>Cloud Services and Distributed Computing</p>
+                                            <p>B</p>
+                                        </li>
+                                        <li class="list-group-item d-flex justify-content-between">
+                                            <p>Data Analysis</p>
+                                            <p>B</p>
+                                        </li>
+                                        <li class="list-group-item d-flex justify-content-between">
+                                            <p>Operating Systems</p>
+                                            <p>C</p>
+                                        </li>
+                                        <li class="list-group-item d-flex justify-content-between">
+                                            <p>Server-side Web Development</p>
+                                            <p>C+</p>
+                                        </li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Year 4 -->
+                        <div class="accordion-item">
+                            <h2 class="accordion-header" id="year4-header">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#year4">
+                                    Year 4
+                                </button>
+                            </h2>
+                            <div id="year4" class="accordion-collapse collapse" data-bs-parent="#modulesAccordion">
+                                <div class="accordion-body">
+                                    <ul class="list-group">
+                                        <li class="list-group-item d-flex justify-content-between">
+                                            <p>DevOps - Continuous Integration and Deployment</p>
+                                            <p>-</p>
+                                        </li>
+                                        <li class="list-group-item d-flex justify-content-between">
+                                            <p>Enterprise Performance Architecture</p>
+                                            <p>-</p>
+                                        </li>
+                                        <li class="list-group-item d-flex justify-content-between">
+                                            <p>Interactive Media Design & Visualisation</p>
+                                            <p>-</p>
+                                        </li>
+                                        <li class="list-group-item d-flex justify-content-between">
+                                            <p>Private Cloud Architecture</p>
+                                            <p>-</p>
+                                        </li>
+                                        <li class="list-group-item d-flex justify-content-between">
+                                            <p>Project</p>
+                                            <p>-</p>
+                                        </li>
+                                        <li class="list-group-item d-flex justify-content-between">
+                                            <p>System Operations in the Public</p>
+                                            <p>-</p>
+                                        </li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+                </div> 
+            </div> 
+        </div>
+    </section>
+
+
+    <!-- Projects Section -->
+    <section id="projects" class="py-5 fade-in">
+        <div class="container">
+            <h2 class="mb-4">Projects</h2>
+
+            <div class="row g-4">
+                <!-- Project 1 -->
+                <div class="col-md-4">
+                    <div class="card h-100">
+                        <img src="images/Y2_Project.png" class="card-img-top" alt="Project Image">
+                        <div class="card-body">
+                            <h5 class="card-title">Bus Locator</h5>
+                            <p class="card-text">
+                                Developed a Bus Locator website enabling users to track live bus locations on selected routes. The project included a fully functioning front-end and back-end, 
+                                with a database that updates in real-time using sensors to show bus locations on a map. The system was designed to provide accurate, real-time updates to users.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 2 -->
+                <div class="col-md-4">
+                    <div class="card h-100">
+                        <img src="images/Y3_Project.png" class="card-img-top" alt="Project Image">
+                        <div class="card-body">
+                            <h5 class="card-title">Electronic Visit Verification System</h5>
+                            <p class="card-text">
+                                This is a web-based appointment booking system built with Django. It connects patients and workers (like service providers or medical professionals), allowing them to manage and schedule appointments efficiently alongside logging a visit at a patients home. It includes role-based UI: different pages for workers and patients achieved through split logic and conditional buttons (e.g., “Log Visit” only shows if not already logged). Overall, this system provides a and user-friendly solution for managing appointments and home visit logs, ensuring efficiency and accessibility for both patients and workers.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 3 -->
+                <div class="col-md-4">
+                    <div class="card h-100">
+                        <img src="images/Y4_Project.png" class="card-img-top" alt="Project Image">
+                        <div class="card-body">
+                            <h5 class="card-title">Unified Multi-Cloud Monitoring System</h5>
+                            <p class="card-text">
+                                A unified multi cloud real time monitoring system across three different technology stacks, AWS, Azure and Prometheus. The project simulates IoT telemetry from a device 
+                                (e.g., temperature, pressure, flow) and sends it through a Python MQTT publisher into three different monitoring pipelines. Here each pipeline ingests, processes, stores and visualises 
+                                the same data so their performance can be compared. AWS uses IoT Core, CloudWatch Metrics and Alarms; Azure uses IoT Hub, Stream Analytics and Log Analytics; and Prometheus uses an MQTT exporter with Grafana for visualisation. 
+                                The system demonstrates how multi-cloud observability can be centralised into one interface and provides a practical evaluation of three different monitoring approaches under identical conditions.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Work Experience Section -->
+    <section id="experience" class="py-5 bg-light fade-in">
+        <div class="container">
+            <h2 class="mb-4">Work Experience</h2>
+
+            <div class="row g-4">
+
+                <!-- Experience 1 -->
+                <div class="col-md-6">
+                    <div class="p-4 bg-white border rounded">
+                        <h4>Access Control & Security</h4>
+                        <p class="text-muted mb-1">Alertline</p>
+                        <p class="text-muted">2024 - Present</p>
+                        <p>
+                            <ul>
+                                <li>Monitored and system logged all personnel and vehicles entering and leaving the site.</li>
+                                <li>Verified identification and credentials of visitors, contractors and employees to ensure authorized access.</li>
+                                <li>Maintained constant communication with the central security room, reporting any unusual activities, security breaches or emergencies.</li>
+                                <li>Coordinated with security personnel to manage site safety and respond to incidents.</li>
+                            </ul>
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills & Achievements Section -->
+    <section id="skills" class="py-5 fade-in">
+        <div class="container">
+            <h2 class="mb-4">Skills & Achievements</h2>
+
+            <div class="row">
+
+                <!-- Technical Skills -->
+                <div class="col-md-6">
+                    <h4>Technical Skills</h4>
+
+                    <ul class="list-group">
+                        <li class="list-group-item">Networking & Routing (Cisco, OS fundamentals)</li>
+                        <li class="list-group-item">Linux & System Administration</li>
+                        <li class="list-group-item">Cloud Platforms (AWS, Azure)</li>
+                        <li class="list-group-item">Python (Scripting, MQTT, Data handling)</li>
+                        <li class="list-group-item">Front-end Development (HTML, CSS, Bootstrap)</li>
+                        <li class="list-group-item">Problem-solving & Troubleshooting</li>
+                        <li class="list-group-item">Database Design & SQL</li>
+                        <li class="list-group-item">Information Security Fundamentals</li>
+                        <li class="list-group-item">Data Analysis & Visualization (Pandas, NumPy, Matplotlib)</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Hobbies & Interests Section -->
+    <section id="hobbies" class="py-5 bg-light fade-in">
+        <div class="container">
+            <h2 class="mb-4">Hobbies & Interests</h2>
+
+            <div class="row g-4">
+                <!-- Hobby 1 -->
+                <div class="col-md-4">
+                    <div class="card h-100 text-center p-4">
+                        <h5 class="mt-3">Fitness</h5>
+                        <p>I train regularly and enjoy focusing on strength, discipline and improving physical performance. It has taught me to stay consistent and motivated in other areas of life.</p>
+                    </div>
+                </div>
+
+                <!-- Hobby 2 -->
+                <div class="col-md-4">
+                    <div class="card h-100 text-center p-4">
+                        <h5 class="mt-3">Hiking & Nature</h5>
+                        <p>I like exploring outdoor environments. It's a break from screens and a way to reset mentally.</p>
+                    </div>
+                </div>
+
+                <!-- Hobby 3 -->
+                <div class="col-md-4">
+                    <div class="card h-100 text-center p-4">
+                        <h5 class="mt-3">Gaming</h5>
+                        <p>I enjoy competitive games and I'm interested in the design and systems behind them.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-5 fade-in">
+        <div class="container text-center">
+            <h2 class="mb-4">Contact Me</h2>
+
+            <p>If you'd like to reach out, you can use the options below:</p>
+
+            <!-- Contact Button (opens modal) -->
+            <button class="btn btn-primary w-50 mb-3" data-bs-toggle="modal" data-bs-target="#contactModal">
+                Contact Me
+            </button>
+
+            <!-- LinkedIn Button -->
+            <a href="https://www.linkedin.com/in/karoliskuklis/" target="_blank" class="btn btn-outline-primary w-50 mb-2">
+                LinkedIn
+            </a>
+        </div>
+    </section>
+
+
+    <!-- Contact Modal -->
+    <div class="modal fade" id="contactModal" tabindex="-1" aria-labelledby="contactModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content">
+
+        <div class="modal-header">
+            <h5 class="modal-title" id="contactModalLabel">Contact Information</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+
+        <div class="modal-body">
+            <p><strong>Email:</strong> karoliskuklis@gmail.com</p>
+            <p><strong>Phone:</strong> 0852758259</p>
+        </div>
+
+        <div class="modal-footer">
+            <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+        </div>
+
+        </div>
+    </div>
+    </div>
+
+
+    <!-- Footer -->
+    <footer class="py-3 bg-dark text-white text-center">
+
+    </footer>
+
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- Custom JS -->
+    <script src="js/script.js"></script>
+</body>
+</html>
